@@ -1,0 +1,37 @@
+{% load static %}
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Мій сайт{% endblock %}</title>
+
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="{% static 'global.css' %}" />
+
+    {% block extra_head %}{% endblock %}
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="/">Головна</a></li>
+          <li><a href="/products/">Товари</a></li>
+          <li><a href="/profile/">Профіль</a></li>
+          <li><a href="/contact/">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <footer>
+      <p>&copy; 2026 Мій сайт. Всі права зберігаються.</p>
+    </footer>
+
+    <!-- Global Scripts -->
+    <script src="{% static 'global.js' %}"></script>
+
+    {% block extra_js %}{% endblock %}
+  </body>
+</html>

@@ -1,0 +1,18 @@
+{% extends "base.html" %} {% load static %} {% block title %}Мій профіль{%
+endblock %} {% block extra_head %}
+<link rel="stylesheet" href="{% static 'myapp/profile.css' %}" />
+{% endblock %} {% block content %}
+<h1>Мій профіль</h1>
+
+<div class="profile-container">
+  <div class="profile-info">
+    <p><strong>Ім'я:</strong> Артур</p>
+    <p><strong>Email:</strong> artur@example.com</p>
+    <p><strong>Телефон:</strong> +38 (098) 123-45-67</p>
+  </div>
+
+  <button>Редагувати профіль</button>
+</div>
+{% endblock %} {% block extra_js %}
+<script src="{% static 'myapp/profile.js' %}"></script>
+{% endblock %}

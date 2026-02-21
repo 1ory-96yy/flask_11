@@ -1,0 +1,13 @@
+{% extends "base.html" %} {% load static %} {% block title %}Товари{% endblock
+%} {% block extra_head %}
+<link rel="stylesheet" href="{% static 'myapp/css/products.css' %}" />
+{% endblock %} {% block content %}
+<h1>Каталог товарів</h1>
+
+<div class="products-grid">
+  {% for product in products %} {% include "card.html" with product=product %}
+  {% endfor %}
+</div>
+{% endblock %} {% block extra_js %}
+<script src="{% static 'myapp/js/products.js' %}"></script>
+{% endblock %}

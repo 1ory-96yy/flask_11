@@ -1,0 +1,14 @@
+{% extends "base.html" %} {% load static %} {% block title %}Головна сторінка{%
+endblock %} {% block extra_head %}
+<link rel="stylesheet" href="{% static 'myapp/css/home.css' %}" />
+{% endblock %} {% block content %}
+<div class="welcome-section">
+  <h1>Ласкаво просимо на нашу сторінку!</h1>
+  <p>
+    Це головна сторінка нашого сайту. Тут ви можете знайти інформацію про наш
+    сервіс, переглянути каталог товарів та переглянути інформацію про профіль.
+  </p>
+</div>
+{% endblock %} {% block extra_js %}
+<script src="{% static 'myapp/js/home.js' %}"></script>
+{% endblock %}
